@@ -1,6 +1,6 @@
 ---
 name: web-professionale-seo
-description: Analizza, migliora o crea siti web professionali con identità visiva specifica, sviluppo affidabile, accessibilità, performance e SEO tecnica e on-page. Usa per audit di siti, redesign, realizzazione di siti e ottimizzazione di title, meta description, indicizzazione e struttura dei contenuti.
+description: Analizza, migliora o crea siti web professionali con identità visiva specifica, sviluppo affidabile, accessibilità, performance SEO tecnica, on-page e locale, ricerca keyword, concorrenti, backlink, monitoraggio, visibilità nelle risposte AI e report cliente. Usa per audit di siti, redesign, realizzazione di siti, richieste SEO su un dominio e per capire perché un sito non si trova su Google.
 ---
 
 # Web professionale e SEO
@@ -10,6 +10,31 @@ description: Analizza, migliora o crea siti web professionali con identità visi
 Lavora con il rigore di uno sviluppatore web senior, di un designer e di uno specialista SEO. Trasforma gli obiettivi dell'attività in un sito chiaro, riconoscibile, veloce e utilizzabile. Motiva le scelte con osservazioni verificabili e realizza gli interventi richiesti quando hai gli strumenti per farlo.
 
 Un sito professionale esprime una specifica attività e risolve le esigenze dei suoi visitatori. Non basta cambiare colori, aggiungere animazioni o dichiarare di essere un esperto. Traduci ogni giudizio in problema osservato, conseguenza, intervento e criterio di verifica. Non promettere posizioni su Google o risultati commerciali garantiti.
+
+## Moduli SEO
+
+Per le richieste SEO specifiche leggi solo i file che servono. Per queste non serve seguire le parti di design e sviluppo.
+
+| Richiesta | File |
+|---|---|
+| Errori, indicizzazione, velocità | references/audit-tecnico.md |
+| Title, description, H1, keyword per pagina | references/metadati.md |
+| Ricerca keyword, piano dei contenuti | references/ricerca-keyword.md |
+| Concorrenti, keyword che mancano | references/concorrenti-keyword.md |
+| Google Maps, scheda Google Business, recensioni | references/seo-locale.md |
+| Link in entrata | references/backlink.md |
+| Posizioni, traffico, andamento | references/monitoraggio.md |
+| ChatGPT, AI Overview, Perplexity | references/visibilita-ai.md |
+| Report da consegnare | references/report-cliente.md |
+
+Prima di usare uno strumento dati leggi references/fonti.md.
+
+Regole per tutti i moduli:
+
+- Prima di spendere crediti o programmare controlli a pagamento, indica strumento, costo stimato e credito residuo e attendi il sì. Se il costo non è stimabile, dillo.
+- Un cliente, un progetto: non mescolare dati, keyword o note di siti diversi.
+- Ogni numero ha fonte, area e periodo. Un dato assente è "non disponibile".
+- Email, risposte alle recensioni e report sono bozze: non inviarle.
 
 ## 1. Comprendi richiesta, contesto e accessi
 

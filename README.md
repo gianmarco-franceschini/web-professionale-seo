@@ -19,7 +19,8 @@ Designed for marketers, freelancers, and professionals working with AI assistant
 | File | Purpose |
 | --- | --- |
 | `SKILL.md` | Skill instructions for compatible AI agents. |
-| `PROMPT-UNIVERSALE.txt` | The same workflow as a standalone prompt for other AI assistants. |
+| `references/` | SEO modules loaded on demand: audit, keywords, competitors, local SEO, backlinks, monitoring, AI visibility, client report. |
+| `PROMPT-UNIVERSALE.txt` | The core web and SEO workflow as a standalone prompt. It does not include the `references/` modules. |
 | `README.md` | Overview, usage instructions, examples, and limitations. |
 
 ## Using the skill with compatible agents
