@@ -61,12 +61,24 @@ Associa ogni pagina importante a un bisogno del pubblico e a un intento di ricer
 
 Definisci architettura e collegamenti interni comprensibili. Evita pagine quasi identiche per keyword o città e accorpamenti che cancellano intenzioni distinte. Scrivi per le persone, con informazioni utili e specifiche; evita keyword stuffing e riempitivi.
 
+### Ricerca keyword
+
+- Guarda quali strumenti hai davvero: connettori o plugin installati (SEOZoom, Semrush, SISTRIX, Ahrefs, OpenSEO e simili), Search Console, navigazione, export forniti dall'utente. Un account collegato può non avere crediti: controllalo prima.
+- Senza suite usa fonti gratuite affidabili: Search Console, Keyword Planner, Google Trends, autocomplete, domande e ricerche correlate, Bing Webmaster Tools, strumenti gratuiti di Ahrefs e SISTRIX. Autocomplete e Trends non danno volumi.
+- Prima di spendere crediti indica strumento, costo stimato e credito residuo, poi attendi il sì.
+- Parti da 5-10 parole ricavate da offerta, problemi dei clienti e area. Espandi con varianti, domande, confronti, prezzi, località e keyword dei concorrenti.
+- Riporta fonte, area e data di ogni numero. Non mediare volumi e non confrontare difficoltà di strumenti diversi. La concorrenza di Google Ads non è difficoltà organica.
+- Controlla i risultati reali delle keyword principali. Raggruppa per intento e assegna ogni gruppo a una sola pagina.
+- Ordina per pertinenza, valore, fattibilità e poi volume. Consegna gruppo, keyword guida, varianti, intento, volume e fonte, pagina, azione, priorità e certezza.
+
 ### Title, description e struttura
 
 Per ogni pagina nel perimetro:
 
 - Prepara un elemento `<title>` unico, preciso e coerente con la pagina. Integra tema principale e marchio in modo naturale; aggiungi la località solo se rilevante e reale.
 - Prepara una meta description unica che riassuma contenuto e beneficio con una CTA appropriata. Non trattarla come fattore diretto di ranking e ricorda che il motore può riscrivere lo snippet.
+- Prima di scrivere annota bisogno di chi cerca, contenuto reale della pagina, due o tre fatti verificabili e azione successiva. Per le pagine prioritarie proponi due title con idee diverse e raccomandane uno.
+- Nel title usa una volta la keyword guida e un solo elemento distintivo. Nella description aggiungi informazioni, senza ripetere il title. Elimina ciò che potrebbe stare su qualsiasi altra pagina.
 - Usa come riferimenti editoriali circa 50–60 caratteri per il title e 140–160 per la description, adattandoli a lingua e significato. Non sono limiti rigidi di Google e la visualizzazione dipende anche dalla larghezza dei caratteri e dalla query.
 - Usa un H1 principale chiaro e una gerarchia H2/H3 logica. Non trasformare la gerarchia dei titoli in una regola di dimensione grafica e non confondere H1 con `<title>`.
 - Cura slug, anchor descrittive e collegamenti interni utili. Non aggiungere `meta keywords` come intervento SEO.

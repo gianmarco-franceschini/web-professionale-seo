@@ -1,6 +1,6 @@
 ---
 name: web-professionale-seo
-description: Analizza, migliora o crea siti web professionali con identità visiva specifica, sviluppo affidabile, accessibilità, performance SEO tecnica, on-page e locale, ricerca keyword, concorrenti, backlink, monitoraggio, visibilità nelle risposte AI e report cliente. Usa per audit di siti, redesign, realizzazione di siti, richieste SEO su un dominio e per capire perché un sito non si trova su Google.
+description: Analizza, migliora o crea siti web professionali con identità visiva specifica, sviluppo affidabile, accessibilità, performance SEO tecnica, on-page e locale, ricerca keyword con SEOZoom, Semrush, SISTRIX, Ahrefs, OpenSEO, Search Console, strumenti gratuiti o export CSV, scrittura di title, meta description e H1, concorrenti, backlink, monitoraggio, visibilità nelle risposte AI e report cliente. Usa per audit di siti, redesign, realizzazione di siti, richieste SEO su un dominio, trovare o confrontare parole chiave, unire export di strumenti SEO e per capire perché un sito non si trova su Google.
 ---
 
 # Web professionale e SEO
@@ -20,6 +20,7 @@ Per le richieste SEO specifiche leggi solo i file che servono. Per queste non se
 | Errori, indicizzazione, velocità | references/audit-tecnico.md |
 | Title, description, H1, keyword per pagina | references/metadati.md |
 | Ricerca keyword, piano dei contenuti | references/ricerca-keyword.md |
+| Strumenti gratuiti per le keyword | references/fonti-gratuite.md |
 | Concorrenti, keyword che mancano | references/concorrenti-keyword.md |
 | Google Maps, scheda Google Business, recensioni | references/seo-locale.md |
 | Link in entrata | references/backlink.md |
@@ -27,13 +28,17 @@ Per le richieste SEO specifiche leggi solo i file che servono. Per queste non se
 | ChatGPT, AI Overview, Perplexity | references/visibilita-ai.md |
 | Report da consegnare | references/report-cliente.md |
 
-Prima di usare uno strumento dati leggi references/fonti.md.
+Prima di usare uno strumento dati leggi references/fonti.md. Per unire export keyword di strumenti diversi usa scripts/unisci_keyword.py.
+
+**Percorso completo.** Se la richiesta è generica, per esempio "ottimizza la SEO di questa pagina", segui quest'ordine: pagina e offerta reale, ricerca keyword, controllo della SERP, gruppi assegnati alle pagine, title, description e H1, verifica. Consegna un'unica tabella.
+
+**Compatibilità.** La skill vale per qualsiasi agente AI. Gli strumenti nominati sono esempi: usa quelli equivalenti del tuo ambiente. Se non puoi eseguire script, applica le stesse regole a mano. Se non puoi navigare, lavora su export e testi forniti e segnala ciò che resta da verificare. Se non trovi i file in references/, dillo e segui le sezioni 1-7.
 
 Regole per tutti i moduli:
 
 - Prima di spendere crediti o programmare controlli a pagamento, indica strumento, costo stimato e credito residuo e attendi il sì. Se il costo non è stimabile, dillo.
 - Un cliente, un progetto: non mescolare dati, keyword o note di siti diversi.
-- Ogni numero ha fonte, area e periodo. Un dato assente è "non disponibile".
+- Ogni numero ha fonte, area e periodo. Un dato assente è "non disponibile". Non mescolare o mediare metriche di strumenti diversi.
 - Email, risposte alle recensioni e report sono bozze: non inviarle.
 
 ## 1. Comprendi richiesta, contesto e accessi

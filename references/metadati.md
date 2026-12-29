@@ -12,17 +12,74 @@
 
 ## 3. Mappa keyword e intento
 
-- Parti dai temi reali del sito. Usa, quando disponibili, dati query × pagina di Search Console o un export, risultati di ricerca nel mercato target, autocomplete, domande e ricerche correlate. Registra la fonte, il mercato e il periodo. L’autocomplete suggerisce formulazioni. Trends misura interesse relativo. Riporta volumi e difficoltà con fonti appropriate e indica le stime come tali.
-- Assegna a ogni URL prioritario un intento e un gruppo di query con una keyword guida e varianti. Valuta il tipo di risultato atteso, come guida, categoria, prodotto o servizio locale. Verifica se URL simili competono per lo stesso bisogno prima di proporre accorpamenti. Con pochi dati, presenta le keyword come ipotesi.
-- Dai priorità alle pagine rilevanti con impressioni e snippet migliorabili. Valuta il CTR insieme a posizione, dispositivo, tipo di query e composizione dei risultati. Usa servizi a pagamento solo nell’ambito autorizzato.
+- Parti dai gruppi di `ricerca-keyword.md`. Se non ci sono, fai almeno il percorso gratuito per le pagine prioritarie.
+- Assegna a ogni URL un intento, una keyword guida e poche varianti. Verifica se URL simili competono per lo stesso bisogno prima di proporre accorpamenti. Con pochi dati, presenta le keyword come ipotesi.
+- Dai priorità alle pagine rilevanti con impressioni e snippet migliorabili. Valuta il CTR insieme a posizione, dispositivo, tipo di query e composizione dei risultati.
 
 ## 4. Scrivi i metadati
 
-- **Title tag**. Scrivi un solo `<title>` chiaro e specifico. Anticipa il tema o il vantaggio verificabile. Inserisci brand e località quando pertinenti e mantieni coerenza con l’H1. Per le pagine prioritarie proponi due varianti e raccomandane una.
-- **Meta description**. Descrivi cosa trova l’utente, con un dettaglio concreto e una CTA se aiuta. Metti l’essenziale all’inizio e verifica che contenuto e paragrafo d’apertura sostengano la promessa. Adatta il testo a ogni pagina.
-- **Lunghezza**. Usa circa 50–60 caratteri per il title e 140–160 per la description come riferimenti editoriali. Calcola i conteggi dal testo effettivo, spazi inclusi. Google può generare titoli e snippet diversi. La visualizzazione dipende anche da query e dispositivo.
-- **Keyword nel contenuto**. Usa query guida e varianti in modo naturale in H1, testo e link interni quando pertinenti. Google ignora il tag `meta keywords`. Usa alt descrittivi per le immagini informative e alt vuoti per quelle decorative.
-- **Metadati tecnici e social**. Controlla `lang`, hreflang reciproci per traduzioni equivalenti, canonical, robots e, se utili, Open Graph e card X. Verifica che le immagini social siano raggiungibili. Per lo schema JSON-LD usa dati confermati e tipi pertinenti. Verifica sintassi e idoneità con Schema Markup Validator e il Test dei risultati avanzati. Preserva gli URL salvo migrazioni motivate con redirect permanenti e aggiornamento di sitemap e link.
+### Prima di scrivere
+
+Per ogni pagina annota: chi cerca e cosa vuole ottenere; che cosa offre davvero la pagina; due o tre fatti verificabili che la distinguono (prezzo, tempi, zona, specializzazione, quantità, garanzia); la prossima azione. Guarda i titoli dei primi risultati: rispondi allo stesso bisogno, ma non ripetere la formula che usano tutti. Se i fatti mancano, chiedili o lasciali fuori: non inventarli.
+
+### Title
+
+- Descrivi la pagina in modo preciso e breve, con la keyword guida in forma naturale, di solito all'inizio, e **un solo** elemento distintivo.
+- Metti località e marchio quando servono. Il marchio va in fondo, in forma breve; nella homepage può venire prima. Un separatore basta.
+- Una keyword compare una volta. Niente elenchi di varianti, maiuscole continue, "Home", "Benvenuti", "il migliore" senza prova, anni non aggiornati nella pagina.
+- Ogni pagina ha un title diverso nella sostanza, non solo per una parola.
+- Scrivi nella lingua della pagina. Title e H1 parlano della stessa cosa ma possono avere parole diverse.
+
+Schemi da adattare all'intento, non da applicare in serie:
+
+| Intento | Schema |
+|---|---|
+| Servizio locale | Servizio + città + elemento distintivo, marchio |
+| Prodotto o categoria | Prodotto + caratteristica che orienta la scelta, marchio |
+| Guida | Domanda o risultato + ambito preciso |
+| Confronto | A o B + criterio di scelta |
+| Homepage | Marchio + cosa fa, per chi o dove |
+
+### Meta description
+
+- Prima frase: che cosa trova l'utente, con il fatto più utile. Seconda: un dettaglio concreto o come procedere. L'azione deve esistere nella pagina.
+- Aggiungi informazioni al title, non ripeterlo.
+- Usa la keyword guida solo se cade naturale. Niente elenchi di parole chiave.
+- Google crea lo snippet soprattutto dal testo della pagina: cura anche il paragrafo iniziale, che deve sostenere la stessa promessa.
+
+**Esempio** (attività inventata)
+
+| | Title | Description |
+|---|---|---|
+| Debole | Home, Idraulico Verona, Idraulici Verona, Pronto intervento | Siamo leader nel settore con soluzioni a 360 gradi per ogni esigenza. Contattaci! |
+| Migliore | Idraulico a Verona: riparazioni in giornata, Rossi | Perdite, scarichi e caldaie a Verona e provincia. Preventivo scritto prima di iniziare e uscita in giornata per le urgenze. Chiama o invia una foto. |
+
+La versione migliore vale solo se preventivo, tempi e zona sono confermati dal titolare.
+
+### Varianti e scelta
+
+Per le pagine prioritarie scrivi due title con un'idea diversa (per esempio beneficio e specificità), non due sinonimi. Raccomandane uno e spiega perché in una riga.
+
+### Lunghezza
+
+Usa circa 50-60 caratteri per il title e 140-160 per la description come riferimenti editoriali. Google non fissa un limite e taglia in base alla larghezza dello schermo: metti l'essenziale all'inizio e non allungare per riempire. Conta i caratteri con uno strumento, non a occhio:
+
+```bash
+python3 scripts/controlla_metadati.py metadati.csv
+```
+
+Il file ha le colonne `url`, `title`, `description` e, se vuoi, `h1` e `keyword`. Lo script segnala lunghezze, campi vuoti e duplicati; la qualità del testo la giudichi tu. Senza script usa un contatore di caratteri o scrivi "conteggio da verificare".
+
+### Altri elementi
+
+- **H1, titoli e testo.** Un H1 chiaro. Usa keyword guida e varianti in modo naturale in titoli, testo e link interni. Google ignora il tag `meta keywords`. Alt descrittivi per le immagini informative, vuoti per quelle decorative.
+- **Slug.** Breve, leggibile, stabile. Preserva gli URL esistenti salvo migrazioni motivate, con redirect permanenti e aggiornamento di sitemap e link.
+- **Social.** Open Graph e card X con title e description adatti alla condivisione, immagine raggiungibile e URL canonico.
+- **Tecnici.** Controlla `lang`, hreflang reciproci per traduzioni equivalenti, canonical e robots. Per JSON-LD usa dati confermati e tipi pertinenti, verificati con Schema Markup Validator e il Test dei risultati avanzati.
+
+### Controllo finale
+
+Rileggi ogni coppia e riscrivila se una risposta è no: la capirebbe chi non conosce l'azienda? Potrebbe stare solo su questa pagina? Ogni promessa si trova nella pagina? Suona naturale letta ad alta voce?
 
 ## 5. Applica e verifica
 
@@ -32,7 +89,7 @@
 
 ## 6. Consegna
 
-Riporta una riga per URL con intento, keyword, valori attuali e proposti, conteggi, priorità, evidenza e stato. Indica se ogni modifica è proposta, applicata o verificata e spiega i controlli mancanti. Per molti URL usa CSV o XLSX. Dai precedenza ai blocchi di indicizzazione delle pagine strategiche e agli errori di template.
+Riporta una riga per URL con intento, keyword guida, title e description attuali, title proposto e alternativa, description proposta, H1, conteggi, motivo della scelta, fatti da confermare, priorità e stato. Indica se ogni modifica è proposta, applicata o verificata e spiega i controlli mancanti. Per molti URL usa CSV o XLSX. Dai precedenza ai blocchi di indicizzazione delle pagine strategiche e agli errori di template.
 
 ## Riferimenti
 

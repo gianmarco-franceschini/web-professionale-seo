@@ -1,6 +1,6 @@
 # Professional Web Design & SEO
 
-A reusable AI skill and standalone prompt for analyzing, improving, and building professional websites. It provides a structured workflow for visual design, web development, accessibility, performance, and technical and on-page SEO.
+A reusable AI skill and standalone prompt for analyzing, improving, and building professional websites. It provides a structured workflow for visual design, web development, accessibility, performance, technical and on-page SEO, keyword research, and metadata writing.
 
 Designed for marketers, freelancers, and professionals working with AI assistants. The skill instructions and standalone prompt are written in **Italian**; this README is in English.
 
@@ -10,7 +10,8 @@ Designed for marketers, freelancers, and professionals working with AI assistant
 - Define a visual direction based on the business, audience, and brand.
 - Improve responsive layouts, navigation, calls to action, and accessibility.
 - Review performance and technical implementation using available tools.
-- Plan page-level keywords, titles, meta descriptions, and internal links.
+- Research keywords across the SEO tools you have (SEOZoom, Semrush, SISTRIX, Ahrefs, OpenSEO, Search Console) or from their CSV exports, with a no-subscription path based on reliable free sources.
+- Plan page-level keywords and internal links, and write titles and meta descriptions with alternatives and a length check.
 - Review crawlability, canonical URLs, robots directives, sitemaps, and structured data where relevant.
 - Implement authorized changes and report what was proposed, applied, and verified.
 
@@ -19,13 +20,17 @@ Designed for marketers, freelancers, and professionals working with AI assistant
 | File | Purpose |
 | --- | --- |
 | `SKILL.md` | Skill instructions for compatible AI agents. |
-| `references/` | SEO modules loaded on demand: audit, keywords, competitors, local SEO, backlinks, monitoring, AI visibility, client report. |
-| `PROMPT-UNIVERSALE.txt` | The core web and SEO workflow as a standalone prompt. It does not include the `references/` modules. |
+| `references/` | SEO modules loaded on demand: audit, keywords, free sources, metadata, competitors, local SEO, backlinks, monitoring, AI visibility, client report. |
+| `scripts/unisci_keyword.py` | Merges keyword exports from different tools into one CSV, keeping each source's values separate. Python 3, no dependencies. |
+| `scripts/controlla_metadati.py` | Counts characters and flags empty or duplicate titles and descriptions. Python 3, no dependencies. |
+| `PROMPT-UNIVERSALE.txt` | The core web, keyword and metadata workflow as a standalone prompt, for assistants that cannot load skill folders. It does not include the `references/` modules or the scripts. |
 | `README.md` | Overview, usage instructions, examples, and limitations. |
 
 ## Using the skill with compatible agents
 
-Import the skill folder or `SKILL.md` according to your platform's instructions. Installation paths and supported formats vary by product. Downloading this repository does not automatically install the skill in your account.
+The skill is plain Markdown with optional Python scripts and does not depend on a specific AI product. Tool names in the modules are examples: the agent uses whatever equivalent it has.
+
+Import the whole skill folder (preferred, so the modules are available) or `SKILL.md` according to your platform's instructions. Installation paths and supported formats vary by product. Downloading this repository does not automatically install the skill in your account.
 
 ## Using the standalone prompt
 
@@ -75,6 +80,7 @@ This is an example request, not a claim that a website audit has been performed.
 
 These instructions guide an AI assistant; they do not add tools, accounts, or access permissions.
 
+- Data from SEO suites requires your own account, connection or export, and may consume credits. The skill asks before spending them.
 - Inspecting a live website requires browsing tools or materials supplied by the user.
 - Applying changes requires authorized access to project files or a CMS.
 - Measuring performance, checking functionality, and confirming indexing require appropriate tools or verified data.
