@@ -16,6 +16,24 @@
 - Assegna a ogni URL un intento, una keyword guida e poche varianti. Verifica se URL simili competono per lo stesso bisogno prima di proporre accorpamenti. Con pochi dati, presenta le keyword come ipotesi.
 - Dai priorità alle pagine rilevanti con impressioni e snippet migliorabili. Valuta il CTR insieme a posizione, dispositivo, tipo di query e composizione dei risultati.
 
+### Dagli strumenti ai titoli
+
+Usa i passi che gli strumenti disponibili consentono, in quest'ordine. Costi e consenso in `fonti.md`.
+
+1. **Stato attuale:** `scripts/estrai_metadati.py` (gratis) o l'audit della suite (`run_site_audit`, poi `get_audit_issues`).
+2. **Query reali:** Search Console per coppie query e pagina; per una pagina filtra sul suo URL. Le priorità sono le query in posizione 4-20 con molte impressioni.
+3. **Domanda:** volumi e difficoltà solo per le candidate (`get_keyword_metrics` o la funzione equivalente).
+4. **SERP:** primi risultati nell'area giusta (`get_serp_results` o lettura diretta): tipo di pagina, promesse usate nei titoli, cosa manca.
+5. **Scrittura e controllo:** sezione 4, poi `scripts/controlla_metadati.py`.
+6. **Dopo la pubblicazione:** rileggi con `estrai_metadati.py`, controlla `inspect_urls`, confronta il CTR dopo almeno 28 giorni.
+
+Senza Search Console salta il passo 2 e presenta le keyword come ipotesi. Non riscrivere il title di una pagina che rende bene solo per rientrare in una lunghezza.
+
+```bash
+python3 scripts/estrai_metadati.py --sitemap https://sito.it/sitemap.xml -o metadati.csv
+python3 scripts/controlla_metadati.py metadati.csv
+```
+
 ## 4. Scrivi i metadati
 
 ### Prima di scrivere

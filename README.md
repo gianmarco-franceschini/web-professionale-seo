@@ -20,8 +20,9 @@ Designed for marketers, freelancers, and professionals working with AI assistant
 | File | Purpose |
 | --- | --- |
 | `SKILL.md` | Skill instructions for compatible AI agents. |
-| `references/` | SEO modules loaded on demand: audit, keywords, free sources, metadata, competitors, local SEO, backlinks, monitoring, AI visibility, client report. |
+| `references/` | SEO modules loaded on demand: audit, keywords, free sources, metadata, competitors, local SEO, Search Console setup, backlinks, monitoring, AI visibility, client report. |
 | `scripts/unisci_keyword.py` | Merges keyword exports from different tools into one CSV, keeping each source's values separate. Python 3, no dependencies. |
+| `scripts/estrai_metadati.py` | Reads title, description, H1, canonical and robots from public pages or a sitemap into a CSV. Python 3, no dependencies. |
 | `scripts/controlla_metadati.py` | Counts characters and flags empty or duplicate titles and descriptions. Python 3, no dependencies. |
 | `PROMPT-UNIVERSALE.txt` | The core web, keyword and metadata workflow as a standalone prompt, for assistants that cannot load skill folders. It does not include the `references/` modules or the scripts. |
 | `README.md` | Overview, usage instructions, examples, and limitations. |

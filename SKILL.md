@@ -23,12 +23,13 @@ Per le richieste SEO specifiche leggi solo i file che servono. Per queste non se
 | Strumenti gratuiti per le keyword | references/fonti-gratuite.md |
 | Concorrenti, keyword che mancano | references/concorrenti-keyword.md |
 | Google Maps, scheda Google Business, recensioni | references/seo-locale.md |
+| Search Console: verifica, sitemap, indicizzazione | references/search-console.md |
 | Link in entrata | references/backlink.md |
 | Posizioni, traffico, andamento | references/monitoraggio.md |
 | ChatGPT, AI Overview, Perplexity | references/visibilita-ai.md |
 | Report da consegnare | references/report-cliente.md |
 
-Prima di usare uno strumento dati leggi references/fonti.md. Per unire export keyword di strumenti diversi usa scripts/unisci_keyword.py.
+Prima di usare uno strumento dati leggi references/fonti.md. Per unire export keyword di strumenti diversi usa scripts/unisci_keyword.py. Per leggere i metadati attuali usa scripts/estrai_metadati.py e per controllarli scripts/controlla_metadati.py.
 
 **Percorso completo.** Se la richiesta è generica, per esempio "ottimizza la SEO di questa pagina", segui quest'ordine: pagina e offerta reale, ricerca keyword, controllo della SERP, gruppi assegnati alle pagine, title, description e H1, verifica. Consegna un'unica tabella.
 
